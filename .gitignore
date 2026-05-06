@@ -8,4 +8,5 @@ build/
 .env
 .env.*
 .cache/
+.tools/
 .DS_Store
