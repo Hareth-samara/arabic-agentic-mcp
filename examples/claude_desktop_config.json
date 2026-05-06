@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "arabic-agentic-mcp": {
+      "command": "arabic-agentic-mcp",
+      "args": [],
+      "env": {}
+    }
+  }
+}
